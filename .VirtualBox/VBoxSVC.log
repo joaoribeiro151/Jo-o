@@ -1,0 +1,142 @@
+00:00:00.004113 main     VirtualBox COM Server 7.1.10 r169112 win.amd64 (Jun  3 2025 13:11:30) release log
+00:00:00.004114 main     Log opened 2025-06-08T23:41:06.753602500Z
+00:00:00.004115 main     Build Type: release
+00:00:00.004118 main     OS Product: Windows 10
+00:00:00.004118 main     OS Release: 10.0.19045
+00:00:00.004119 main     OS Service Pack: 
+00:00:00.016886 main     DMI Product Name: A520M-D
+00:00:00.023069 main     DMI Product Version: Default string
+00:00:00.023295 main     Firmware type: BIOS
+00:00:00.023305 main     Host RAM: 14767MB (14.4GB) total, 9297MB (9.0GB) available
+00:00:00.023309 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.023310 main     Process ID: 5140
+00:00:00.023310 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.023515 main     Windows Features:
+00:00:00.023515 main       Core Isolation (Memory Integrity): Not supported
+00:00:00.057610          VirtualBox: object creation starts
+00:00:00.059216          Home directory: 'C:\Users\João\.VirtualBox'
+00:00:00.059556          Installed Drivers:
+00:00:00.061534            C:\Windows\System32\drivers\VBoxSup.sys (Version: 7.1.10.19112)
+00:00:00.062253            C:\Windows\System32\drivers\VBoxUSBMon.sys (Version: 7.1.10.19112)
+00:00:00.062522            C:\Windows\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.1.10.19112)
+00:00:00.062785            C:\Windows\system32\DRIVERS\VBoxNetAdp6.sys (Version: 7.1.10.19112)
+00:00:00.074178          Loading settings file "C:\Users\João\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.078737          usbLibGetDevices: Starting USB device enumeration
+00:00:00.095816          usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:00.095987          USB: Unknown USB device detected (idVendor: 0x30fa, idProduct: 0x0400)
+00:00:00.115658          HostDnsMonitor: initializing
+00:00:00.118953          HostDnsMonitor: updating information
+00:00:00.119736          HostDnsMonitor: old information
+00:00:00.119737            no server entries
+00:00:00.119738            no domain set
+00:00:00.119738            no search string entries
+00:00:00.119738          HostDnsMonitor: new information
+00:00:00.119738            server 1: 8.8.8.8
+00:00:00.119739            server 2: 1.1.1.1
+00:00:00.119739            no domain set
+00:00:00.119739            no search string entries
+00:00:00.150259          VD: VDInit finished with VINF_SUCCESS
+00:00:00.156311          Platform architecture set to 'x86'
+00:00:00.166568          Loading settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:00:00.168371          Platform architecture set to 'x86'
+00:00:00.170339          VirtualBox: object created
+00:00:00.235660          Saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.237947          Finished saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml"
+00:00:00.238069          Saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.239841          Finished saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml"
+00:00:00.239962          Saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.241396          Finished saving settings file "C:\Users\João\.VirtualBox\VirtualBox.xml"
+00:00:00.908202          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:00.988166          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:10.764125          Launched VM: 84977200 pid: 3340 (0xd0c) frontend: GUI/Qt name: windows2029
+00:00:10.839859          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:10.866397          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:14.567737          Platform architecture set to 'x86'
+00:00:14.636546          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:14.638914          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is PoweredOff)}, preserve=false aResultDetail=0
+00:00:15.032907          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={70401eef-c8e9-466b-9660-45cb3e9979e4} aComponent={ExtPackManagerWrap} aText={No extension pack by the name 'Oracle VirtualBox Extension Pack' was found}, preserve=false aResultDetail=0
+00:00:15.079051          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:15.754364          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:15.757672          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:15.759962          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={The machine is not mutable or saved (state is Starting)}, preserve=false aResultDetail=0
+00:00:15.767652          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:15.867268          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:00:15.868871          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+00:00:15.872969          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:15.874734          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Starting)}, preserve=false aResultDetail=0
+00:00:16.205672          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:16.205995          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:16.206230          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Property 'CRYPT/KeyId' does not exist}, preserve=false aResultDetail=0
+00:00:16.206521          HostDnsMonitorProxy::GetDomainName: no domain set
+00:00:16.206548          HostDnsMonitorProxy::GetNameServers:
+00:00:16.206552            name server 1: 8.8.8.8
+00:00:16.206555            name server 2: 1.1.1.1
+00:00:16.206584          HostDnsMonitorProxy::GetSearchStrings:
+00:00:16.206590            no search string entries
+00:00:16.219703          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+00:00:16.235664          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:16.267633          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:19.066610          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:00:19.068320          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+00:00:19.071435          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:19.082141          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:23.349247          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:00:23.350908          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+00:00:23.354137          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:23.360705          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:00:49.477624          Added USB filter (ID=1, type=2) for device C0F4:07F5 rev 0110, c/s/p 00/00/00, Manufacturer=`Usb KeyBoard' Product=`Usb KeyBoard' Serial=`<null>'
+00:00:50.016066 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:00:50.024811 USBPROXY usbLibDevGetHubPortDevices: No DriverKey on hub USB#ROOT_HUB30#5&376620e7&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 1
+00:00:50.024826 USBPROXY usbLibDevCfgDrGet: IOCTL_USB_GET_DESCRIPTOR_FROM_NODE_CONNECTION #1 failed (dwErr=433) on hub USB#ROOT_HUB30#5&376620e7&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 1
+00:00:50.024982 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:00:50.025270 USBPROXY USB: Unknown USB device detected (idVendor: 0x0000, idProduct: 0x0000)
+00:00:50.684357 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:00:50.701446 USBPROXY usbLibVuDevicePopulate: Found VBoxUSB on `\\?\usb#vid_80ee&pid_cafe#6&16caf7f2&0&1#{00873fdf-cafe-80ee-aa5e-00c04fb1720b}' (rc=0)
+00:00:50.701528 USBPROXY usbLibGetDevices: Found 2 USB devices, 1 captured
+00:07:23.037071          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:07:23.041890          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+00:07:23.046791          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:07:23.053711          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:07:23.057522          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:07:23.063882          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+00:23:05.170604 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:23:05.180372 USBPROXY usbLibGetDevices: Found 1 USB devices, 0 captured
+00:23:12.594501 USBPROXY usbLibGetDevices: Starting USB device enumeration
+00:23:12.619209 USBPROXY usbLibGetDevices: Found 2 USB devices, 0 captured
+00:28:01.333739          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+00:28:01.335583          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+00:28:01.340894          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:28:01.348489          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:22:02.086582          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:22:02.088722          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:22:02.097536          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:22:02.104766          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:28:12.537098          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:28:12.556240          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:28:12.561215          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:28:12.567686          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:28:17.690896          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:28:17.693659          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:28:17.697443          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:28:17.704568          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:28:22.912399          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:28:22.914238          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:28:22.917710          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:28:22.923336          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:28:58.208691          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:28:58.214054          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:28:58.217408          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:28:58.223117          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:29:44.225145          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:29:44.241843          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:29:44.245438          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+01:29:44.251920          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Running)}, preserve=false aResultDetail=0
+01:49:35.572065          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:49:36.966621          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:49:36.975807          Saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox" with version "1.19-windows"
+01:49:36.977450          Finished saving settings file "C:\Users\João\VirtualBox VMs\windows2029\windows2029.vbox"
+01:49:36.983872          ERROR [COM]: aRC=E_FAIL (0x80004005) aIID={bea3ef5c-de2f-4b74-aa3a-15d6249371a0} aComponent={RecordingSettingsWrap} aText={Recording not started}, preserve=false aResultDetail=0
+01:49:37.480334          ERROR [COM]: aRC=E_INVALIDARG (0x80070057) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={SessionMachine} aText={Properties with TRANSIENT or TRANSRESET flag cannot be set or modified if VM is not running}, preserve=false aResultDetail=0
+01:49:41.560274 main     WM_QUERYENDSESSION: shutdown (0x00000000)
+01:49:41.560302 main     No active connections: bActivity = false, lock count = 1
+01:49:41.565226 main     WM_ENDSESSION: shutdown (TRUE/0x00000000)
